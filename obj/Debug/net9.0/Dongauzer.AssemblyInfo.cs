@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Dongauzer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c6b9d353977010af4bfea64b9013aaccef04096")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d5771844df46c313c93f1a4000aa7fe539b6d80")]
 [assembly: System.Reflection.AssemblyProductAttribute("Dongauzer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Dongauzer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

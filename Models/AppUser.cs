@@ -1,3 +1,4 @@
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Dongauzer.Models
@@ -5,7 +6,9 @@ namespace Dongauzer.Models
     [Table("app_users")]
     public class AppUser
     {
+        [Key]
         [Column("id")]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public long Id { get; set; }
 
         [Column("name")]

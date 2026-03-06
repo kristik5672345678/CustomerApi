@@ -6,5 +6,5 @@ wwwroot\js\main.js
 C:\GitRepos\CustomersAPI\wwwroot\css\style.css
 C:\GitRepos\CustomersAPI\wwwroot\index.html
 C:\GitRepos\CustomersAPI\wwwroot\js\auth.js
-C:\GitRepos\CustomersAPI\wwwroot\js\main.js
 C:\GitRepos\CustomersAPI\wwwroot\js\customers.js
+C:\GitRepos\CustomersAPI\wwwroot\js\main.js

@@ -34,6 +34,7 @@ namespace Dongauzer.Controllers
 
                 var newUser = new AppUser
                 {
+                    Id = (await db.Users.MaxAsync(u => (int?)u.Id) ?? 0) + 1,
                     Name = registerRequest.Name,
                     Email = registerRequest.Email,
                     Address = registerRequest.Address,

@@ -59,6 +59,7 @@ namespace Dongauzer.Controllers
 
                 var newCustomer = new Customer
                 {
+                    Id = (await db.Customers.MaxAsync(c => (int?)c.Id) ?? 0) + 1,
                     Name = customer.Name,
                     Email = customer.Email,
                     Address = customer.Address
