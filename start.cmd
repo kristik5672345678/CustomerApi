@@ -1,1 +1,1 @@
-.\bin\Release\publish\CustomersApi.exe
+.\bin\Release\publish\Dongauzer.exe
